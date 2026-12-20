@@ -269,7 +269,7 @@ Cada sección reúne su maqueta y especificación. El identificador UI-03 se ret
 
 ### UI-17 — Actividades archivadas
 
-![UI-17 — Actividades archivadas](peneles/UI-117.png)
+![UI-17 — Actividades archivadas](peneles/UI-17.png)
 
 **Tipo:** Pantalla independiente  
 **Trazabilidad:** RF-06, RF-12, RF-17
